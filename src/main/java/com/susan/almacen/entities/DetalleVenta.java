@@ -27,7 +27,7 @@ public class DetalleVenta {
     private Venta venta;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "ID_PRODUCTOS", nullable = false)
+    @JoinColumn(name = "ID_PRODUCTO", nullable = false)
     private Producto producto;
 
     @Column(name = "CANTIDAD_PRODUCTO", nullable = false)
