@@ -100,6 +100,7 @@ public class ProductoServiceImpl implements ProductoService {
 
         return productoRepository.findById(id).orElseThrow(
                 () -> new RecursoNoEncontradoException(
-                        "Producto no encontrado: " + id));
+                        "Producto no encontrado con id: " + id));
     }
+
 }
